@@ -1,0 +1,212 @@
+/*  Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  .c_padding {
+    padding-top: 50px;
+    padding-bottom: 60px;
+  }
+
+  header {
+    padding: 12px 0;
+  }
+
+  .menu {
+    background: #0b0f19;
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .menu ul li a {
+    padding: 10px 12px !important;
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .banner {
+    padding-top: 85px;
+  }
+
+  .b_text,
+  .a_title,
+  .tec_text,
+  .faq_title,
+  .c_title,
+  .in_title,
+  .n_title, 
+   .s_title 
+  {
+    text-align: center;
+  }
+
+  .b_h1,
+  .s_h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .c_fun {
+    padding: 20px 12px;
+  }
+
+  .c_fun h2 {
+    font-size: 1.9rem;
+  }
+
+  .feature-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .price_item {
+    padding: 28px 20px;
+  }
+
+  .price_val {
+    font-size: 2.1rem;
+  }
+
+  .c_forms {
+    padding: 20px 16px;
+  }
+
+  .newsletter .c_input,
+  .newsletter .btn_cm {
+    width: 100%;
+    height: 48px;
+    justify-content: center;
+  }
+
+  .f_icon,
+  .f_text {
+    text-align: center;
+  }
+}
+
+
+   
+
+/*  Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+
+
+  .c_padding {
+    padding-top: 50px;
+    padding-bottom: 70px;
+  }
+
+  header {
+    padding: 10px 0;
+  }
+
+  .menu ul li a {
+    padding: 10px 15px !important;
+    font-size: 18px;
+    text-align: left;
+  }
+
+  .b_text,
+  .a_title {
+    text-align: center;
+  }
+
+  .b_h1 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .s_h1 {
+    font-size: 34px;
+    line-height: 44px;
+  }
+
+  .s_item {
+    padding: 20px 16px;
+  }
+
+  .t_item {
+    padding: 20px 16px;
+  }
+
+  .t_icon a {
+       
+        width: 30px;
+        height: 30px;
+       
+        
+      }
+
+  .newsletter .c_input,
+  .newsletter .btn_cm {
+    height: 45px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .f_icon,
+  .f_text {
+    text-align: center;
+  }
+   
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+    
+
+
+
+
+
+
+    
+    
+
+
+/*  Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) { 
+
+.b_h1,
+  .s_h1 {
+    font-size: 36px;
+    line-height: 46px;
+  }
+
+
+
+    
+
+
+
+}
+
+/*  Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+  
+ }
+
+/*  Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px)and (max-width: 1399.98px) {  }
+
+ /* Extra extra large devices (large desktops, 1400px and up) * */
+@media (min-width: 1400px){ 
+   
+   
+   
+ }
